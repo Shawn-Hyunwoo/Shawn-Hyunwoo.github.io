@@ -41,13 +41,14 @@ cv:
         start_date: 2025-07
         end_date: present
         highlights:
-          - "Co-developed PADO-Pauli (arXiv:2610.17755), an open-source, differentiable Pauli-propagation engine in PyTorch: a circuit is compiled once into sparse tensor maps, then evaluated and back-propagated in batch on CUDA and ROCm GPUs. Zero filtering removes propagated Pauli terms that cannot contribute to the result (~1.5x faster batched evaluation, 1.4-3.0x lower steady-state memory)."
-          - "Against NVIDIA cuPauliProp 0.4.0 on one A100 80 GB: 2.7-10.1x faster evaluation, 3.3-13.3x faster forward and backward passes, 206x higher throughput on batched inputs, and 3.1x less GPU memory at 16 qubits (14.5 vs. 45.4 GB), completing a setting in which cuPauliProp ran out of device memory."
-          - "Reproduced IBM's 127-qubit kicked-Ising utility experiment on one AMD MI300X with under 0.7 GB of GPU memory (RMS deviation 0.032 from the hardware data); extended the engine with a hybrid CPU-storage / GPU-compute mode, prototyped multi-GPU execution on an 8-GPU NVIDIA Blackwell node, and ported Pauli-propagation simulation to the Tenstorrent Blackhole p150a NPU."
-          - "Co-first author of SAFE ma-QAOA (IEEE QCE 2026): Pauli-propagation pre-training, parameter distillation and exact fine-tuning achieved better solution quality than standard training while reducing estimated QPU workload by ~95% on average."
+          - "Developed a latent-space quantum GAN for KRAS G12D inhibitor discovery (National Research Foundation of Korea), trained on a Transformer latent space built from 1.4M augmented SMILES."
           - "Co-developed mixed IQP-QCBMs, ancilla-augmented mixtures of IQP circuits for generative modeling, benchmarked from 16 to 784 qubits."
-          - "Sole developer of a latent-space quantum GAN for KRAS G12D inhibitor discovery (National Research Foundation of Korea), trained on a Transformer latent space built from 1.4M augmented SMILES."
           - "Built a neural-network quantum error mitigation (QEM) model that reduced the total variation distance (TVD) to ideal outputs; studied VQE and QAOA noise on IBM, IonQ, and Quantinuum hardware."
+          - "Co-developed SAFE ma-QAOA (IEEE QCE 2026): Pauli-propagation pre-training, parameter distillation and exact fine-tuning achieved better solution quality than standard training while reducing estimated QPU workload by ~95% on average."
+          - "The SAFE ma-QAOA workflow built on PADO-Pauli passed an independent test by Korea's Telecommunications Technology Association (TTA, Oct 2026)."
+          - "Co-developed PADO-Pauli (arXiv:2610.17755), a publicly released, differentiable Pauli-propagation engine in PyTorch (on PyPI as `padopauli`, free for noncommercial use): a circuit is compiled once into sparse tensor maps, then evaluated and back-propagated in batch on CUDA and ROCm GPUs. Zero filtering removes propagated Pauli terms that cannot contribute to the result (~1.5x faster batched evaluation, 1.4-3.0x lower steady-state memory)."
+          - "Against NVIDIA cuPauliProp 0.4.0 on one A100 80 GB: 2.7-10.1x faster evaluation, 3.3-13.3x faster forward and backward passes, 206x higher throughput on batched inputs, and 3.1x less GPU memory at 16 qubits (14.5 vs. 45.4 GB), completing a setting in which cuPauliProp ran out of device memory."
+          - "Reproduced IBM's 127-qubit kicked-Ising utility experiment on one AMD MI300X with under 0.7 GB of GPU memory (RMS deviation 0.032 from the hardware data); extended the engine with a hybrid CPU-storage / GPU-compute mode, prototyped multi-GPU execution on an 8-GPU NVIDIA Blackwell node, and ported Pauli-propagation simulation to Tenstorrent Blackhole NPUs (p150a, p300c)."
 
       - company: Sogang University, Department of Physics
         position: Research Assistant (Supervisor — Prof. Minsoo Kim)
@@ -99,13 +100,23 @@ cv:
     # The web CV renders only section titles it knows (Education, Experience, Publications, Projects, ...).
     # Custom sections like the ones below must use `bullet:` entries, otherwise they render empty.
     Presentations:
+      - bullet: "**Assessing the Reliability of Truncated Pauli Propagation with Convergence Tests, Error Bounds, and Reactivity** (oral), APS Global Physics Summit 2027, Atlanta, Apr 2027"
+      - bullet: "**PADO-Pauli: Accelerated Pauli Propagation on GPUs and NPUs** (poster), APS Global Physics Summit 2027, Atlanta, Apr 2027"
+      - bullet: "**Investigating the Reliability of Pauli Propagation** (oral), 2027 Annual Meeting of the Quantum Information Society of Korea, Gangneung, Feb 2027"
+      - bullet: "**PADO-Pauli: Accelerated Pauli Propagation on GPUs and NPUs** (poster), 2027 Annual Meeting of the Quantum Information Society of Korea, Gangneung, Feb 2027"
+      - bullet: "**Replacing the Generator with a Quantum Circuit in Molecular GANs** (poster), 2027 Annual Meeting of the Quantum Information Society of Korea, Gangneung, Feb 2027"
+      - bullet: "**Trainability and Mode Separation of Mixed IQP-QCBMs** (oral, given by co-author Youngseok Lee), ML4QT Symposium (Machine Learning to Advance Quantum Technologies) 2026, Waterloo, Sep 2026"
       - bullet: "**PADO-Pauli: A GPU-Accelerated Implementation of Pauli Propagation** (poster), ML4QT Symposium (Machine Learning to Advance Quantum Technologies) 2026, Waterloo, Sep 2026"
       - bullet: "**SAFE ma-QAOA: Surrogate-Assisted and Fine-Tuning Enhanced Multi-Angle QAOA with Parameter Distillation** (oral), IEEE Quantum Week (QCE 2026), Technical Papers Track (Quantum Algorithms), Toronto, Sep 2026"
       - bullet: "**PADO-Pauli: A GPU-Accelerated Implementation of Pauli Propagation** (poster), IEEE International Conference on Quantum Computing and Engineering (QCE) 2026, Poster Track, Toronto, Sep 2026"
-      - bullet: "**SAFE ma-QAOA: Multi-Angle QAOA with Parameter Distillation** (poster), Conference on Quantum Information (CQI 2026), held with Quantum Korea 2026, Seoul, Jul 2026"
+      - bullet: "**PADO-Pauli: A GPU-Accelerated Implementation of Pauli Propagation** (poster), Conference on Quantum Information (CQI 2026), held with Quantum Korea 2026, Seoul, Jul 2026"
       - bullet: "**SAFE ma-QAOA: Multi-Angle QAOA with Parameter Distillation** (invited talk), Waterloo Quantum Club (WQC), University of Waterloo (online), Jul 2026"
       - bullet: "**SAFE ma-QAOA: Multi-Angle QAOA with Parameter Distillation** (poster), Quantum Future Korea 2026 (2nd National Undergraduate Quantum Conference), Seoul, May 2026"
-      - bullet: "**Two Approaches of Potential Quantum Advantage with Quantum Generative Models in Drug Discovery** (poster), 1st National Undergraduate Quantum Conference & Annual Meeting of the Quantum Information Society of Korea, Seoul, Feb 2026"
+      - bullet: "**Two Approaches of Potential Quantum Advantage with Quantum Generative Models in Drug Discovery** (poster), Annual Meeting of the Quantum Information Society of Korea, Seoul, Feb 2026"
+      - bullet: "**Two Approaches of Potential Quantum Advantage with Quantum Generative Models in Drug Discovery** (poster), 1st National Undergraduate Quantum Conference, Seoul, Feb 2026"
+
+    Academic Service:
+      - bullet: "**Session Chair**, *Error Mitigation on Noisy Processors* (mini-symposium), APS Global Physics Summit 2027, Atlanta, Apr 2027"
 
     Selected Projects:
       - bullet: |-
@@ -116,21 +127,21 @@ cv:
       - bullet: |-
           **Quantum Generative Models for Drug Discovery** (Jul 2025 – present). Norma, Inc. — part of the NRF Korea Quantum Computing Challenge (2024-2026).
 
-          - Leading quantum generative model development for KRAS G12D inhibitor discovery.
+          - Developing quantum generative models for KRAS G12D inhibitor discovery.
           - Curated 1.4M augmented SMILES; built pipelines encoding SMILES into (4, 16)-dimensional latent vectors via a Transformer.
           - Developed a Quantum GAN that generates latent vectors mimicking the encoder distribution to propose novel molecular candidates.
+
+      - bullet: |-
+          **AI-autoresearch** (Nov 2026 – present). Personal open-source project ([code](https://github.com/Shawn-Hyunwoo/AI-autoresearch), [showcase](https://shawn-hyunwoo.github.io/AI-autoresearch/)).
+
+          - Built a controller that takes one research question through literature review, experiments or proofs, and a final report, using language models from several vendors with human approval points.
+          - Experiments are run and scored by the controller with hash-locked scoring files, and results are audited by a model from a different vendor; five end-to-end demo runs are public.
 
       - bullet: |-
           **Neural-Network Quantum State Tomography (NN-QST) via RBM** (Mar 2025 – Jun 2025). Sogang University.
 
           - Built a Restricted Boltzmann Machine (RBM) generative model to reconstruct quantum states from measurement bitstrings.
           - Managed the full ML pipeline from preprocessing through training to fidelity evaluation, recovering states from measurement statistics alone.
-
-      - bullet: |-
-          **Solving Combinatorial Optimization with Quantum Algorithms**
-
-          - Implemented QAOA-based solutions for the NP-hard fractional Knapsack Problem on quantum computers.
-          - Formulated optimization problems as Ising Hamiltonians and applied heuristic optimization strategies.
 
       - bullet: |-
           **Full-stack Remote Control System for Laboratory Instrumentation**
@@ -174,13 +185,23 @@ cv:
       - name: Quantum Hardware
         keywords: "IBM (Eagle, Heron, Nighthawk), IonQ (Forte), Quantinuum (H2)"
       - name: Accelerators
-        keywords: "NVIDIA GPUs (GB300, RTX PRO 6000, A100; CUDA), AMD GPUs (MI300X, MI325X; ROCm), Tenstorrent NPU (Blackhole p150a)"
+        keywords: "NVIDIA GPUs (GB300, RTX PRO 6000, A100; CUDA), AMD GPUs (MI300X, MI325X; ROCm), Tenstorrent NPU (Blackhole p150a, p300c)"
       - name: Experimental Physics
         keywords: "Interferometry, SPDC, Hall effect, optical alignment"
       - name: Tools
         keywords: "Git, GitHub"
 
     Teaching and Outreach:
+      - bullet: |-
+          **Lecturer — Quantum Computing and Quantum Algorithms**, Hallym University, Chuncheon, South Korea (Nov 2026)
+
+          - Taught sessions 1 and 2 of a four-session course for graduate students: qubits, entanglement and teleportation; phase kickback, Deutsch–Jozsa and Grover search. Wrote the lecture notes and Qiskit labs.
+
+      - bullet: |-
+          **Lecturer — Understanding Quantum Algorithms**, Advanced AI Course, Kwangwoon University, Seoul, South Korea (Nov 2026)
+
+          - Taught session 3 of a seven-session course, covering theory and Qiskit lab for students and AI practitioners.
+
       - bullet: |-
           **Technical Demo & Presentation**, Norma, Inc. — Conference Outreach, Tokyo, Japan / Seoul, South Korea / Toronto, Canada (Jun 2026 – Sep 2026)
 
