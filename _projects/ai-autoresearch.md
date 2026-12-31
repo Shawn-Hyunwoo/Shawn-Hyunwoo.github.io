@@ -12,6 +12,8 @@ related_publications: false
 
 🔗 **Code:** [github.com/Shawn-Hyunwoo/AI-autoresearch](https://github.com/Shawn-Hyunwoo/AI-autoresearch) (MIT) &nbsp;·&nbsp; 🖥️ **Showcase:** [interactive page (EN/KO)](https://shawn-hyunwoo.github.io/AI-autoresearch/) &nbsp;·&nbsp; 📂 **Demo runs:** [AI-autoresearch-demos](https://github.com/Shawn-Hyunwoo/AI-autoresearch-demos)
 
+{% include figure.liquid loading="eager" path="assets/img/projects/ai-autoresearch.png" class="img-fluid rounded z-depth-1" zoomable=true alt="AI-autoresearch workflow from research plan to output, with human approval points" %}
+
 **How it keeps results trustworthy**
 
 - The controller, not an agent, runs and scores the experiments. Scoring files are locked read-only and checked by SHA-256 hash, and held-out answers stay outside the agents' workspace.

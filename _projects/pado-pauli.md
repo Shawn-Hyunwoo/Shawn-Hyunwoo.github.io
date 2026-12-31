@@ -14,6 +14,10 @@ related_publications: false
 
 It propagates observables backward through a circuit in the Heisenberg picture, compiling a circuit **once** into reusable sparse tensor maps that can then be evaluated many times — exactly the workload shape of **VQE**, **QAOA** and quantum machine learning. The engine pairs a compiled **C++ backend (a PyTorch C++ extension)** with **native PyTorch autograd**, so gradients flow straight through expectation-value evaluation into any classical layer, with GPU work running on CUDA and ROCm.
 
+{% include figure.liquid loading="eager" path="assets/img/projects/pado-pauli.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Evaluation time against number of qubits for PADO-Pauli, cuPauliProp, Qiskit and PauliPropagation.jl" %}
+
+<div class="caption">Evaluation time for depth-3 grid-Ising QAOA circuits. GPU results are from one NVIDIA A100.</div>
+
 **Highlights**
 
 - **Zero filtering** removes propagated Pauli terms that cannot contribute to the result: ~1.5× faster batched evaluation and 1.4–3.0× lower steady-state memory, with no change to any result.
@@ -25,6 +29,6 @@ It propagates observables backward through a circuit in the Heisenberg picture, 
 
 **Independently tested.** In October 2026 the [SAFE ma-QAOA](https://arxiv.org/abs/2605.23377) workflow built on PADO-Pauli was tested by Korea's Telecommunications Technology Association (TTA) and met every agreed criterion.
 
-I authored ~80% of the commits and am the primary author of the core engine, the experiment suite, and the public README. PADO-Pauli is also the classical surrogate behind our [SAFE ma-QAOA](https://arxiv.org/abs/2605.23377) method.
+PADO-Pauli is also the classical surrogate behind our [SAFE ma-QAOA](https://arxiv.org/abs/2605.23377) method.
 
-_Presented as posters at IEEE Quantum Week (QCE 2026, Toronto; two-page paper in the Poster Track) and the ML4QT Symposium 2026 (Waterloo)._
+_Presented as posters at IEEE Quantum Week (QCE 2026, Toronto; two-page paper in the Poster Track), the ML4QT Symposium 2026 (Waterloo) and the Conference on Quantum Information (CQI 2026, Seoul)._
